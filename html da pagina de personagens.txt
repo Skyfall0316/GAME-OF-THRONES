@@ -1,0 +1,34 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+	<head>
+		<meta charset="UTF-8">
+		<title>Nome da aba</title>
+		<link rel="stylesheet" href=".css">
+	</head>
+	<body>
+	<img class="personagem1" src="home/.jpg">
+	<img class="personagem2" src="home/j.jpg">
+	<img class="personagem3" src="home/.jpeg">
+	<img class="personagem4" src="home/.jpg">
+	
+	
+	
+	
+	<div class="divBackHome"><a href="GOT.html"><p id="PBackHome">HOME</p></a></div>
+	<div class="divBackHome2"><a href="CasaStark.html"><p id="PBackHome">BACK</p></a><img class="logoBackHome" src="home/imagemLOGO.png"></div>
+	
+	
+	
+	<div class="div1"><p> DGGDGDFGDFG </p></div>
+	
+	<div class="div2"><p> DGGDGDFGDFG </p></div>
+	
+	<div class="div3"><p> DGGDGDFGDFG </p></div>
+	
+	<div class="div4"><p> DGGDGDFGDFG </p></div>
+	
+	
+	
+	</body>
+
+</html>

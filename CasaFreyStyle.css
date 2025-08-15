@@ -1,0 +1,85 @@
+body {background-color:#676767}
+
+a {text-decoration:none}
+
+
+p {font-size:25px;
+color:#11153A;}
+
+#p2 {font-size:30px;
+color:#fff;
+text-align:right;}
+
+#PBackHome {color:#fff}
+
+
+/*BARRA DE NAVEGAÇÃO HORIZONTAL FEITO COM DIVS */
+
+
+.divFUNDOPRETO{position:absolute;
+border:solid 5px #000;
+height:60px;
+top:0px;
+left:0px;
+right:0px;
+background-color:#000;
+color:#fff}
+
+
+
+
+
+.divBACK{position:absolute;
+border:solid 5px #000;
+height:60px;
+top:0px;
+left:38%;
+background-color:#000;
+color:#fff;
+z-index:1;}
+
+
+.divCHARACTERS{position:absolute;
+border:solid 5px #000;
+height:60px;
+top:0px;
+left:;
+right:36%;
+background-color:#000;
+color:#fff;
+z-index:1;}	
+
+
+.logoBackHome {
+width:65px;
+height:65px;
+position:absolute;
+top:0px;
+left:45.6%;
+z-index:3;
+}
+/*BARRA DE NAVEGAÇÃO HORIZONTAL FEITO COM DIVS */
+
+#imgfundo{
+position:absolute;
+width:600px;
+height:1000px;
+top:75px;
+right:0%;
+Z-index:1;}
+
+#imgcapatop{position:absolute;
+width:400px;
+height:280px;
+top:100px;
+left:15%;
+right:0px;
+Z-index:2;}
+
+#backhome{position:absolute;
+z-index:3;
+width:120px;
+height:120px;
+top:0px;
+left:0px;	
+}
